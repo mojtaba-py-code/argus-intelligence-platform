@@ -94,7 +94,7 @@ services:
 
   clamav:
     profiles: ["scanning"]
-    image: clamav/clamav:1.5.4-debian@sha256:9bb8712a50f0e75166e936c452cd82dd5e5be0b85586598930b5bbb84a99a578
+    image: clamav/clamav:1.5.4-debian@sha256:6982509b9e1415bf23cb49d0c55872fdd57fd2b92be33fa26d487da42d322076
     # clamd listens on 3310 inside the compose network only (never published). Its
     # StreamMaxLength (default 100 MB) must stay above ARGUS_HTTP__MAX_UPLOAD_BYTES.
     volumes: ["clamav-db:/var/lib/clamav"]
