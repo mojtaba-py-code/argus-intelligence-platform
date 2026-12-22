@@ -57,7 +57,7 @@ dependencies = [
     "defusedxml>=0.7.1,<0.8",            # XXE-safe XML parsing (DOCX)
     # --- content processing ---------------------------------------------------------
     "selectolax>=1.0,<2",                # HTML5 parsing (lexbor); never executes scripts
-    "pypdf>=6.19,<7",
+    "pypdf>=6.19,<8",
     "protego>=0.7,<0.8",                 # robots.txt (supports wildcards, unlike urllib)
     "rapidfuzz>=3.14,<4",                # entity resolution
     "fpdf2>=2.8.9,<3",                   # PDF report export
